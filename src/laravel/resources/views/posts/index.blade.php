@@ -6,7 +6,10 @@
             <h2>投稿一覧</h2>
             <p class="muted">MVC の流れを学ぶための、シンプルな CRUD サンプルです。</p>
         </div>
-        <a href="{{ route('posts.create') }}" class="button">新規投稿</a>
+        <div class="actions">
+            <a href="{{ route('api-study') }}" class="button secondary">API学習ページ</a>
+            <a href="{{ route('posts.create') }}" class="button">新規投稿</a>
+        </div>
     </div>
 
     <div class="post-list">

@@ -183,6 +183,26 @@
             white-space: pre-wrap;
         }
 
+        .code-block {
+            margin: 0;
+            padding: 18px;
+            border-radius: 16px;
+            background: var(--base);
+            color: var(--light);
+            overflow-x: auto;
+            line-height: 1.6;
+        }
+
+        code {
+            background: rgba(22, 50, 79, 0.08);
+            padding: 2px 6px;
+            border-radius: 6px;
+        }
+
+        .api-card {
+            margin-bottom: 0;
+        }
+
         .post-item {
             position: relative;
             overflow: hidden;
